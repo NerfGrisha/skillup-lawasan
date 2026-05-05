@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://skillupkids.id/sitemap.xml
